@@ -1,10 +1,13 @@
 {
+  "version": "1.0.0",
   "name": "DUAl UX PWA",
   "description": "DUAl UX Progressive Web App (PWA) Boilerplate.",
   "short_name": "DUAL UX",
-  "start_url": "/",
+  "scope": "/",
+  "start_url": "/app",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "background_color": "#000",
   "theme_color": "#000000",
   "icons": [
     {
@@ -34,8 +37,6 @@
   ],
   "dir": "ltr",
   "lang": "en-US",
-  "orientation": "any",
-  "scope": "/",
   "prefer_related_applications": false,
   "related_applications": []
 }
